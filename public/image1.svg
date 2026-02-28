@@ -1,0 +1,5 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#4F46E5" />
+  <circle cx="200" cy="150" r="80" fill="#E0E7FF" opacity="0.5" />
+  <text x="200" y="150" font-family="Arial" font-size="24" fill="white" text-anchor="middle" dy=".3em">Offline Capable</text>
+</svg>
